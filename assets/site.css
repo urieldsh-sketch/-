@@ -39,3 +39,26 @@ body:before{display:none}.top-banner{height:100px;flex-shrink:0;background:#123a
 #demo-fields{border:0;margin:0;padding:0;min-width:0}
 
 .reading-section .recommendation+.recommendation{margin-top:16px}
+
+/* A light wash for the background page; other content and cards are unchanged. */
+.practice-page .page-heading {
+  margin-block-start:18px;
+  padding:clamp(18px,3vw,32px);
+  border:1px solid #dce8ef;
+  border-radius:20px;
+  background:linear-gradient(120deg,#e8f3fb,#f7fbfd 72%);
+}
+.practice-page .page-heading h1 {margin-block-end:0}
+.practice-page .topic-section {border-top:0;padding-block-start:clamp(21px,3vw,36px)}
+.practice-page .topic-section .section-heading {display:block}
+.practice-page .topic-section .section-heading p {max-width:65ch;margin:0}
+.practice-page .topic-section .service {
+  background:#f2f7fc;
+  border-color:#d7e6f0;
+  border-block-start:3px solid #a8cbe5;
+}
+.practice-page .topic-section .service:nth-child(even) {
+  background:#f2f8f6;
+  border-color:#dbe8e3;
+  border-block-start-color:#b1d2c8;
+}
