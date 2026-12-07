@@ -117,3 +117,81 @@ nav a[aria-current="page"],nav a:hover {background:#eaf0e3;color:var(--ink)}
   .home-research-topics {gap:6px}
   .home-page .home-links {gap:9px}
 }
+
+/* Illustrated masthead and hand-detailed navigation. */
+.top-banner {
+  height:clamp(94px,8vw,115px);
+  background-color:#214d69;
+  background-image:url('images/header-pattern.svg?v=masthead2');
+  background-position:center 51%;
+  border-bottom:1px solid #edcc91;
+}
+body > header {border-bottom-color:#d1d8ca}
+body > header > nav {gap:8px 10px;flex-wrap:wrap}
+body > header > nav > a {
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  padding:7px 12px;
+  min-height:44px;
+  border:1px solid #c7d0c0;
+  border-radius:6px;
+  background:transparent;
+  color:#234657;
+  font-weight:700;
+  line-height:1.24;
+  text-decoration:none;
+}
+body > header > nav > a:hover {
+  border-color:#7a8f84;
+  background-color:#f1eee2;
+  color:var(--ink);
+}
+body > header > nav > a[aria-current="page"] {
+  border-color:#9cae91;
+  background:#e4eddf;
+  color:#173d37;
+  box-shadow:inset 0 -2px #a4b496;
+}
+body > header > nav > a[aria-current="page"]::before {
+  content:"";
+  width:6px;
+  height:6px;
+  flex:none;
+  border-radius:1px;
+  transform:rotate(45deg);
+  background:#567c69;
+}
+.home-kicker::before {
+  width:27px;
+  height:7px;
+  background:linear-gradient(#718c73,#718c73) left center/17px 1px no-repeat, radial-gradient(circle,#bd7851 3px,transparent 3.4px) right center/8px 7px no-repeat;
+}
+.classroom-frame {position:relative}
+.classroom-frame::after {
+  content:"";
+  position:absolute;
+  inset-inline-end:-7px;
+  inset-block-end:-7px;
+  width:19px;
+  height:19px;
+  border-inline-end:1px solid #8b785e;
+  border-block-end:1px solid #8b785e;
+  pointer-events:none;
+}
+.home-research-feature .feature-index {border-inline-start-color:#849879}
+@media(max-width:720px) {
+  .top-banner {height:79px;background-position:60% center}
+  body > header > nav > a {padding:6px 8px;font-size:15px}
+}
+@media(max-width:450px) {
+  body > header > nav {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:6px;
+    max-width:100%;
+  }
+  body > header > nav > a {min-width:0;white-space:normal;text-align:center}
+}
