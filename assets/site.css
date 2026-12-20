@@ -160,3 +160,10 @@ body > header > nav > a[aria-current="page"]::after {
 @media(prefers-reduced-motion:reduce) {
   body > header > nav > a {transition:none}
 }
+
+/* Personal dedication, immediately below the home introduction. */
+.father-tribute{display:grid;grid-template-columns:minmax(0,1fr) clamp(138px,21vw,218px);gap:clamp(18px,4vw,48px);align-items:center}
+.father-tribute-copy{max-width:63ch}
+.father-tribute-copy p{margin-block-end:0;line-height:1.8}
+.father-portrait{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 8px 24px #223b3020}
+@media(max-width:560px){.father-tribute{grid-template-columns:1fr}.father-portrait{width:min(56%,186px);justify-self:start}}
